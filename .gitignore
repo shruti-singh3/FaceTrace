@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset images (privacy)
+dataset/*/*.jpg
+dataset/*/*.png
+
+# Trained model
+trainer/trainer.yml
+
+# OS files
+.DS_Store
+Thumbs.db
